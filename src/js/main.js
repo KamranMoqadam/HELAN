@@ -1346,3 +1346,4 @@ function initializeContentProtection() {
    ========================================================= */
 
 initializeContentProtection();
+

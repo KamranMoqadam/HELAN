@@ -1,75 +1,122 @@
-
 <!-- =========================================================
-     HELAN - English Header
+     HELAN | ENGLISH HEADER
+     Architecture & Interior Design
 ========================================================== -->
 
+<!-- Skip Navigation -->
+<a
+        href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:left-5 focus:top-5 focus:z-100 focus:bg-background focus:px-5 focus:py-3 focus:text-sm focus:font-medium focus:text-text-primary focus:outline focus:outline-offset-2 focus:outline-brand-primary"
+>
+    Skip to main content
+</a>
+
 <header
-        class="font-sans sticky top-0 z-50 w-full border-b border-surface bg-background/95 backdrop-blur-md"
+        class="sticky top-0 z-50 w-full border-b border-surface bg-background/95 font-sans text-text-primary backdrop-blur-md"
 >
     <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
-        <div class="flex h-20 items-center justify-between gap-6">
+        <!-- Header Main Row -->
+        <div class="flex h-20 items-center justify-between gap-5">
 
             <!-- Brand Logo -->
             <a
-                    href="../index.html"
+                    href="./index.html"
                     class="flex shrink-0 items-center"
-                    aria-label="HELAN - Home"
+                    aria-label="HELAN — Home"
             >
                 <img
-                        src="../assets/images/logo/Original%20Logo%20With%20Text.png"
-                        alt="HELAN"
+                        src="./assets/images/logo/Original%20Logo%20With%20Text.png"
+                        alt="HELAN — Architecture and Interior Design"
                         width="4608"
                         height="3696"
                         fetchpriority="high"
-                        class="h-12 w-auto object-contain"
+                        decoding="async"
+                        class="h-11 w-auto object-contain sm:h-12"
                 >
             </a>
 
 
             <!-- Desktop Navigation -->
             <nav
-                    class="hidden items-center gap-9 lg:flex"
-                    aria-label="Main navigation"
+                    class="hidden items-center gap-5 xl:flex 2xl:gap-7"
+                    aria-label="Primary navigation"
             >
 
+                <!-- Home -->
                 <a
-                        href="../index.html"
-                        class="group relative py-2 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./index.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
                     Home
-                    <span class="absolute bottom-0 left-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+
+                    <span
+                            class="absolute bottom-1 left-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
+
+                <!-- About -->
                 <a
-                        href="../projects.html"
-                        class="group relative py-2 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./about.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+                >
+                    About HELAN
+
+                    <span
+                            class="absolute bottom-1 left-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
+                </a>
+
+
+                <!-- Projects -->
+                <a
+                        href="./projects.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
                     Projects
-                    <span class="absolute bottom-0 left-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+
+                    <span
+                            class="absolute bottom-1 left-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
+
+                <!-- Services -->
                 <a
-                        href="../services.html"
-                        class="group relative py-2 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./services.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
                     Services
-                    <span class="absolute bottom-0 left-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+
+                    <span
+                            class="absolute bottom-1 left-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
+
+                <!-- Contact -->
                 <a
-                        href="../contact.html"
-                        class="group relative py-2 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./contact.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium tracking-wide text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
-                    Contact
-                    <span class="absolute bottom-0 left-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+                    Contact HELAN
+
+                    <span
+                            class="absolute bottom-1 left-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
             </nav>
 
 
             <!-- Desktop Actions -->
-            <div class="hidden items-center gap-5 lg:flex">
+            <div class="hidden shrink-0 items-center gap-5 xl:flex">
 
                 <!-- Language Switcher -->
                 <div class="relative">
@@ -77,12 +124,14 @@
                     <button
                             id="language-toggle"
                             type="button"
-                            class="flex items-center gap-2 rounded-sm px-2 py-2 text-sm font-medium text-text-secondary transition-colors duration-300 hover:text-brand-accent"
-                            aria-label="Select language"
+                            class="inline-flex min-h-11 items-center gap-2 px-2 py-2 text-sm font-medium text-text-secondary transition-colors duration-300 hover:text-text-primary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+                            aria-label="Select language. Current language: English"
                             aria-haspopup="true"
                             aria-expanded="false"
                             aria-controls="language-menu"
                     >
+
+                        <!-- Globe Icon -->
                         <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="17"
@@ -102,6 +151,7 @@
 
                         <span>EN</span>
 
+                        <!-- Chevron -->
                         <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="13"
@@ -116,34 +166,34 @@
                         >
                             <path d="m6 9 6 6 6-6"></path>
                         </svg>
+
                     </button>
 
 
                     <!-- Language Dropdown -->
                     <div
                             id="language-menu"
-                            class="invisible absolute right-0 top-full mt-3 min-w-36 translate-y-2 rounded-sm border border-surface bg-background py-2 opacity-0 shadow-lg transition-all duration-200"
-                            role="menu"
+                            class="invisible absolute right-0 top-full mt-3 min-w-36 translate-y-2 border border-surface bg-background py-2 opacity-0 transition-all duration-200"
                             aria-label="Language options"
                     >
 
                         <a
-                                href="../fa/index.html"
+                                href="./fa/index.html"
                                 data-lang="fa"
-                                role="menuitem"
                                 lang="fa"
-                                class="block px-5 py-2.5 text-sm text-text-secondary transition-colors duration-200 hover:bg-surface hover:text-brand-primary"
+                                hreflang="fa"
+                                class="block px-5 py-3 text-sm text-text-secondary transition-colors duration-200 hover:bg-surface hover:text-text-primary focus-visible:bg-surface focus-visible:outline-none"
                         >
                             Persian
                         </a>
 
                         <a
-                                href="../index.html"
+                                href="./index.html"
                                 data-lang="en"
-                                role="menuitem"
                                 lang="en"
+                                hreflang="en"
                                 aria-current="true"
-                                class="block bg-surface px-5 py-2.5 text-sm font-medium text-brand-primary"
+                                class="block bg-surface px-5 py-3 text-sm font-medium text-text-primary"
                         >
                             English
                         </a>
@@ -153,12 +203,12 @@
                 </div>
 
 
-                <!-- Contact CTA -->
+                <!-- Primary CTA -->
                 <a
-                        href="../contact.html"
-                        class="inline-flex items-center justify-center border border-brand-primary bg-brand-primary px-5 py-3 text-xs font-medium tracking-wider text-background transition-all duration-300 hover:border-brand-secondary hover:bg-brand-secondary"
+                        href="./contact.html"
+                        class="inline-flex min-h-11 items-center justify-center border border-brand-primary bg-brand-primary px-6 py-3 text-xs font-medium tracking-[0.12em] text-background transition-colors duration-300 hover:border-brand-secondary hover:bg-brand-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
-                    LET'S TALK
+                    CONTACT
                 </a>
 
             </div>
@@ -168,7 +218,7 @@
             <button
                     id="mobile-menu-toggle"
                     type="button"
-                    class="flex h-11 w-11 items-center justify-center rounded-sm border border-surface text-brand-primary transition-colors duration-300 hover:bg-surface lg:hidden"
+                    class="inline-flex h-11 w-11 shrink-0 items-center justify-center border border-surface text-brand-primary transition-colors duration-300 hover:bg-surface focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary xl:hidden"
                     aria-label="Open navigation menu"
                     aria-expanded="false"
                     aria-controls="mobile-menu"
@@ -219,7 +269,7 @@
         <!-- Mobile Navigation -->
         <div
                 id="mobile-menu"
-                class="hidden border-t border-surface pb-6 pt-4 lg:hidden"
+                class="hidden border-t border-surface pb-6 pt-4 xl:hidden"
         >
 
             <nav
@@ -228,70 +278,87 @@
             >
 
                 <a
-                        href="../index.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./index.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
                     Home
                 </a>
 
                 <a
-                        href="../projects.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./about.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
+                >
+                    About HELAN
+                </a>
+
+                <a
+                        href="./projects.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
                     Projects
                 </a>
 
                 <a
-                        href="../services.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./services.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
                     Services
                 </a>
 
                 <a
-                        href="../contact.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./contact.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
-                    Contact
+                    Contact HELAN
                 </a>
 
             </nav>
 
 
             <!-- Mobile Actions -->
-            <div class="mt-5 flex items-center justify-between gap-4">
+            <div class="mt-6 flex items-center justify-between gap-4">
 
-                <div class="flex items-center gap-4 text-sm">
+                <!-- Mobile Language Switcher -->
+                <nav
+                        class="flex items-center gap-4 text-sm"
+                        aria-label="Language selection"
+                >
 
                     <a
-                            href="../index.html"
+                            href="./index.html"
                             data-lang="en"
                             lang="en"
+                            hreflang="en"
                             aria-current="true"
-                            class="font-medium text-brand-primary"
+                            class="font-medium text-text-primary"
                     >
                         EN
                     </a>
 
-                    <span class="h-4 w-px bg-brand-accent" aria-hidden="true"></span>
+                    <span
+                            class="h-4 w-px bg-brand-accent"
+                            aria-hidden="true"
+                    ></span>
 
                     <a
-                            href="../fa/index.html"
+                            href="./fa/index.html"
                             data-lang="fa"
                             lang="fa"
-                            class="text-text-secondary transition-colors hover:text-brand-accent"
+                            hreflang="fa"
+                            class="text-text-secondary transition-colors duration-200 hover:text-text-primary"
                     >
                         FA
                     </a>
 
-                </div>
+                </nav>
 
 
+                <!-- Mobile Contact CTA -->
                 <a
-                        href="../contact.html"
-                        class="inline-flex items-center justify-center bg-brand-primary px-5 py-3 text-xs font-medium tracking-wider text-background transition-colors duration-300 hover:bg-brand-secondary"
+                        href="./contact.html"
+                        class="inline-flex min-h-11 items-center justify-center bg-brand-primary px-6 py-3 text-xs font-medium tracking-[0.12em] text-background transition-colors duration-300 hover:bg-brand-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
-                    LET'S TALK
+                    CONTACT
                 </a>
 
             </div>

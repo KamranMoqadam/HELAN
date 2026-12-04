@@ -1,77 +1,128 @@
 
 <!-- =========================================================
-     HELAN - Persian Header
+     HELAN | PERSIAN HEADER
+     Architecture & Interior Design
+     Language: Persian (FA)
+     Direction: RTL
 ========================================================== -->
+
+<!-- Skip Navigation -->
+<a
+        href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:right-5 focus:top-5 focus:z-100 focus:bg-background focus:px-5 focus:py-3 focus:text-sm focus:font-medium focus:text-text-primary focus:outline focus:outline-offset-2 focus:outline-brand-primary"
+>
+    رفتن به محتوای اصلی
+</a>
 
 <header
         dir="rtl"
         lang="fa"
-        class="font-fa sticky top-0 z-50 w-full border-b border-surface bg-background/95  backdrop-blur-md"
+        class=" font-fa sticky top-0 z-50 w-full border-b border-surface bg-background/95 text-text-primary backdrop-blur-md"
 >
     <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
-        <div class="flex h-20 items-center justify-between gap-6">
+        <!-- Header Main Row -->
+        <div class="flex h-20 items-center justify-between gap-5">
 
             <!-- Brand Logo -->
             <a
-                    href="../index.html"
+                    href="./index.html"
                     class="flex shrink-0 items-center"
-                    aria-label="هلانه - صفحه اصلی"
+                    aria-label="هلان — صفحه اصلی"
             >
                 <img
                         src="../assets/images/logo/Original%20Logo%20With%20Text.png"
-                        alt="لوگوی هلانه"
+                        alt="هلان — معماری و طراحی داخلی"
                         width="4608"
                         height="3696"
                         fetchpriority="high"
-                        class="h-12 w-auto object-contain"
+                        decoding="async"
+                        class="h-11 w-auto object-contain sm:h-12"
                 >
             </a>
 
 
             <!-- Desktop Navigation -->
             <nav
-                    class="hidden items-center gap-8 lg:flex"
+                    class="hidden items-center gap-5 xl:flex 2xl:gap-7"
                     aria-label="منوی اصلی"
             >
 
+                <!-- Home -->
                 <a
-                        href="../fa/index.html"
-                        class="group relative py-2 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./index.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+                        aria-label="صفحه اصلی"
                 >
                     خانه
-                    <span class="absolute bottom-0 right-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+
+                    <span
+                            class="absolute bottom-1 right-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
+
+                <!-- About -->
                 <a
-                        href="../fa/projects.html"
-                        class="group relative py-2 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./about.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+                >
+                    درباره هلان
+
+                    <span
+                            class="absolute bottom-1 right-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
+                </a>
+
+
+                <!-- Projects -->
+                <a
+                        href="./projects.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
                     پروژه‌ها
-                    <span class="absolute bottom-0 right-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+
+                    <span
+                            class="absolute bottom-1 right-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
+
+                <!-- Services -->
                 <a
-                        href="../fa/services.html"
-                        class="group relative py-2 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./services.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
                     خدمات
-                    <span class="absolute bottom-0 right-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+
+                    <span
+                            class="absolute bottom-1 right-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
+
+                <!-- Contact -->
                 <a
-                        href="../fa/contact.html"
-                        class="group relative py-2 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-brand-accent"
+                        href="./contact.html"
+                        class="group relative whitespace-nowrap py-3 text-sm font-medium text-text-primary transition-colors duration-300 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
-                    تماس با ما
-                    <span class="absolute bottom-0 right-0 h-px w-0 bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+                    تماس با هلان
+
+                    <span
+                            class="absolute bottom-1 right-0 h-px w-0 bg-brand-accent transition-[width] duration-300 group-hover:w-full"
+                            aria-hidden="true"
+                    ></span>
                 </a>
 
             </nav>
 
 
             <!-- Desktop Actions -->
-            <div class="hidden items-center gap-5 lg:flex">
+            <div class="hidden shrink-0 items-center gap-5 xl:flex">
 
                 <!-- Language Switcher -->
                 <div class="relative">
@@ -79,13 +130,14 @@
                     <button
                             id="language-toggle"
                             type="button"
-                            class="flex items-center gap-2 rounded-sm px-2 py-2 text-sm font-medium text-text-secondary transition-colors duration-300 hover:text-brand-accent"
-                            aria-label="انتخاب زبان"
+                            class="inline-flex min-h-11 items-center gap-2 px-2 py-2 text-sm font-medium text-text-secondary transition-colors duration-300 hover:text-text-primary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+                            aria-label="انتخاب زبان. زبان فعلی: فارسی"
                             aria-haspopup="true"
                             aria-expanded="false"
                             aria-controls="language-menu"
                     >
 
+                        <!-- Globe Icon -->
                         <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="17"
@@ -103,8 +155,9 @@
                             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                         </svg>
 
-                        <span>فا</span>
+                        <span>FA</span>
 
+                        <!-- Chevron -->
                         <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="13"
@@ -126,30 +179,31 @@
                     <!-- Language Dropdown -->
                     <div
                             id="language-menu"
-                            class="invisible absolute right-0 top-full mt-3 min-w-36 translate-y-2 rounded-sm border border-surface bg-background py-2 opacity-0 shadow-lg transition-all duration-200"
-                            role="menu"
-                            aria-label="انتخاب زبان"
+                            class="invisible absolute right-0 top-full mt-3 min-w-36 translate-y-2 border border-surface bg-background py-2 opacity-0 transition-all duration-200"
+                            aria-label="گزینه‌های انتخاب زبان"
                     >
 
+                        <!-- Persian - Current Language -->
+                        <a
+                                href="./index.html"
+                                data-lang="fa"
+                                lang="fa"
+                                hreflang="fa"
+                                aria-current="page"
+                                class="block bg-surface px-5 py-3 text-sm font-medium text-text-primary"
+                        >
+                            فارسی
+                        </a>
+
+                        <!-- English -->
                         <a
                                 href="../index.html"
                                 data-lang="en"
-                                role="menuitem"
                                 lang="en"
-                                class="block px-5 py-2.5 text-sm text-text-secondary transition-colors duration-200 hover:bg-surface hover:text-brand-primary"
+                                hreflang="en"
+                                class="block px-5 py-3 text-sm text-text-secondary transition-colors duration-200 hover:bg-surface hover:text-text-primary focus-visible:bg-surface focus-visible:outline-none"
                         >
-                            انگلیسی
-                        </a>
-
-                        <a
-                                href="../fa/index.html"
-                                data-lang="fa"
-                                role="menuitem"
-                                lang="fa"
-                                aria-current="true"
-                                class="block bg-surface px-5 py-2.5 text-sm font-medium text-brand-primary"
-                        >
-                            فارسی
+                            English
                         </a>
 
                     </div>
@@ -157,12 +211,12 @@
                 </div>
 
 
-                <!-- Contact CTA -->
+                <!-- Primary CTA -->
                 <a
-                        href="../fa/contact.html"
-                        class="inline-flex items-center justify-center border border-brand-primary bg-brand-primary px-5 py-3 text-xs font-medium text-background transition-all duration-300 hover:border-brand-secondary hover:bg-brand-secondary"
+                        href="./contact.html"
+                        class="inline-flex min-h-11 items-center justify-center border border-brand-primary bg-brand-primary px-6 py-3 text-xs font-medium text-background transition-colors duration-300 hover:border-brand-secondary hover:bg-brand-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
-                    ارتباط با ما
+                    تماس با ما
                 </a>
 
             </div>
@@ -172,7 +226,7 @@
             <button
                     id="mobile-menu-toggle"
                     type="button"
-                    class="flex h-11 w-11 items-center justify-center rounded-sm border border-surface text-brand-primary transition-colors duration-300 hover:bg-surface lg:hidden"
+                    class="inline-flex h-11 w-11 shrink-0 items-center justify-center border border-surface text-brand-primary transition-colors duration-300 hover:bg-surface focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary xl:hidden"
                     aria-label="باز کردن منوی ناوبری"
                     aria-expanded="false"
                     aria-controls="mobile-menu"
@@ -223,7 +277,7 @@
         <!-- Mobile Navigation -->
         <div
                 id="mobile-menu"
-                class="hidden border-t border-surface pb-6 pt-4 lg:hidden"
+                class="hidden border-t border-surface pb-6 pt-4 xl:hidden"
         >
 
             <nav
@@ -231,50 +285,72 @@
                     aria-label="منوی موبایل"
             >
 
+                <!-- Home -->
                 <a
-                        href="../fa/index.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./index.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
                     خانه
                 </a>
 
+
+                <!-- About -->
                 <a
-                        href="../fa/projects.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./about.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
+                >
+                    درباره هلان
+                </a>
+
+
+                <!-- Projects -->
+                <a
+                        href="./projects.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
                     پروژه‌ها
                 </a>
 
+
+                <!-- Services -->
                 <a
-                        href="../fa/services.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./services.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
                     خدمات
                 </a>
 
+
+                <!-- Contact -->
                 <a
-                        href="../fa/contact.html"
-                        class="border-b border-surface py-3.5 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-brand-accent"
+                        href="./contact.html"
+                        class="border-b border-surface py-4 text-sm font-medium text-text-primary transition-colors duration-200 hover:text-text-secondary focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 >
-                    تماس با ما
+                    تماس
                 </a>
 
             </nav>
 
 
             <!-- Mobile Actions -->
-            <div class="mt-5 flex items-center justify-between gap-4">
+            <div class="mt-6 flex items-center justify-between gap-4">
 
                 <!-- Mobile Language Switcher -->
-                <div class="flex items-center gap-4 text-sm">
+                <nav
+                        class="flex items-center gap-4 text-sm"
+                        aria-label="انتخاب زبان"
+                >
 
+                    <!-- Persian - Current Language -->
                     <a
-                            href="../index.html"
-                            data-lang="en"
-                            lang="en"
-                            class="text-text-secondary transition-colors hover:text-brand-accent"
+                            href="./index.html"
+                            data-lang="fa"
+                            lang="fa"
+                            hreflang="fa"
+                            aria-current="page"
+                            class="font-medium text-text-primary"
                     >
-                        EN
+                        فارسی
                     </a>
 
                     <span
@@ -282,25 +358,26 @@
                             aria-hidden="true"
                     ></span>
 
+                    <!-- English -->
                     <a
-                            href="../fa/index.html"
-                            data-lang="fa"
-                            lang="fa"
-                            aria-current="true"
-                            class="font-medium text-brand-primary"
+                            href="../index.html"
+                            data-lang="en"
+                            lang="en"
+                            hreflang="en"
+                            class="text-text-secondary transition-colors duration-200 hover:text-text-primary"
                     >
-                        FA
+                        English
                     </a>
 
-                </div>
+                </nav>
 
 
                 <!-- Mobile Contact CTA -->
                 <a
-                        href="../fa/contact.html"
-                        class="inline-flex items-center justify-center bg-brand-primary px-5 py-3 text-xs font-medium text-background transition-colors duration-300 hover:bg-brand-secondary"
+                        href="./contact.html"
+                        class="inline-flex min-h-11 items-center justify-center bg-brand-primary px-6 py-3 text-xs font-medium text-background transition-colors duration-300 hover:bg-brand-secondary focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                 >
-                    ارتباط با ما
+                    تماس با ما
                 </a>
 
             </div>
