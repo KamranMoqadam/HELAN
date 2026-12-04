@@ -155,7 +155,17 @@ function getCurrentFileName() {
 
 }
 
+/**
+ * Returns the correct component path
+ * for GitHub Pages and custom domains.
+ */
+function getComponentPath(fileName) {
 
+    const projectBasePath = getProjectBasePath();
+
+    return `${projectBasePath}/components/${fileName}`;
+
+}
 /**
  * Removes duplicate slashes from a path.
  */
@@ -190,9 +200,11 @@ async function loadHeader() {
     }
 
 
-    const headerFile = isPersianPage()
-        ? "../../components/header-fa.html"
-        : "components/header.html";
+    const headerFile = getComponentPath(
+        isPersianPage()
+            ? "header-fa.html"
+            : "header.html"
+    );
 
 
     try {
@@ -934,9 +946,11 @@ async function loadFooter() {
     }
 
 
-    const footerFile = isPersianPage()
-        ? "../../components/footer-fa.html"
-        : "components/footer.html";
+    const footerFile = getComponentPath(
+        isPersianPage()
+            ? "footer-fa.html"
+            : "footer.html"
+    );
 
 
     try {
