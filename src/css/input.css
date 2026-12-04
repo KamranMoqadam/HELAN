@@ -1,10 +1,15 @@
-@import "tailwindcss";
+/*@import "tailwindcss";*/
+/*!* Tailwind CSS Source Paths *!*/
+/*@source "../../components!**!*.html";*/
+/*@source "../../fa!**!*.html";*/
+/*@source "../..!*.html";*/
+/*@source "../js!**!*.js";*/
 
-/* Tailwind CSS Source Paths */
-@source "../../components/**/*.html";
-@source "../../fa/**/*.html";
-@source "../../*.html";
-@source "../js/**/*.js";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
 
 /* =========================================================
    Cormorant Garamond - English (Headings)

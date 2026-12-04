@@ -4,7 +4,8 @@
   "description": "<p align=\"center\">\r   **A Thoughtful Digital Presence for HELAN**\r </p>",
   "main": "index.js",
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./src/css/input.css -o ./src/css/output.css --watch"
+    "dev": "tailwindcss -i ./src/css/input.css -o ./src/css/output.css --watch",
+    "build": "tailwindcss -i ./src/css/input.css -o ./src/css/output.css --minify"
   },
   "keywords": [],
   "author": "",
