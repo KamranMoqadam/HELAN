@@ -398,3 +398,213 @@
     --color-text-primary: #282623;
     --color-text-secondary: #584D44;
 }
+
+/* =========================================================
+   HELAN | GLOBAL VERTICAL SCROLLBAR
+========================================================= */
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: #A28F7F #EDE8E2;
+    scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    width: 7px;
+}
+
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track {
+    background: #EDE8E2;
+}
+
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+    background: #A28F7F;
+    border: 1px solid #EDE8E2;
+    border-radius: 999px;
+    transition: background 0.3s ease;
+}
+
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover {
+    background: #584D44;
+}
+
+html::-webkit-scrollbar-corner,
+body::-webkit-scrollbar-corner {
+    background: #EDE8E2;
+}
+
+
+/* =========================================================
+   HELAN | PROJECT GALLERY VIEWPORT
+========================================================= */
+
+[data-gallery-viewport] {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+[data-gallery-viewport] [data-gallery-slide] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+[data-gallery-viewport] [data-gallery-slide][hidden],
+[data-gallery-thumbnails] [hidden],
+[data-gallery-controls][hidden] {
+    display: none !important;
+}
+
+[data-gallery-viewport] [data-gallery-slide]:not([hidden]) {
+    display: block;
+}
+
+[data-gallery-viewport] [data-gallery-slide] img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   HELAN | THUMBNAIL GALLERY
+   Desktop: 6 Columns × 2 Visible Rows
+   Mobile:  3 Columns × 2 Visible Rows
+   Scroll:  Vertical
+========================================================= */
+
+[data-gallery-thumbnails] {
+    /* Thumbnail dimensions */
+    --thumbnail-gap: 5px;
+    --thumbnail-height: 60px;
+    --thumbnail-columns: 6;
+
+    display: grid !important;
+
+    grid-template-columns: repeat(
+        var(--thumbnail-columns),
+        minmax(0, 1fr)
+    );
+
+    grid-template-rows: repeat(
+        2,
+        var(--thumbnail-height)
+    );
+
+    grid-auto-rows: var(--thumbnail-height);
+    grid-auto-flow: row;
+
+    align-content: start;
+
+    gap: var(--thumbnail-gap);
+
+    width: 100%;
+    min-width: 0;
+
+    /* Exactly two visible rows */
+    height: calc(
+            (var(--thumbnail-height) * 2) + var(--thumbnail-gap)
+    );
+
+    max-height: calc(
+            (var(--thumbnail-height) * 2) + var(--thumbnail-gap)
+    );
+
+    /* Vertical scrolling */
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+
+    overscroll-behavior-y: contain;
+    scroll-behavior: smooth;
+
+    /* Scrollbar spacing */
+    scrollbar-gutter: stable;
+
+    padding: 0 2px 0 0;
+
+    /* Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: #A28F7F #DED7CF;
+}
+
+
+/* =========================================================
+   HELAN | THUMBNAIL BUTTONS
+========================================================= */
+
+[data-gallery-thumbnails] button {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    aspect-ratio: auto;
+
+    overflow: hidden;
+}
+
+[data-gallery-thumbnails] img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   HELAN | THUMBNAIL SCROLLBAR
+   Chrome / Edge / Safari
+========================================================= */
+
+[data-gallery-thumbnails]::-webkit-scrollbar {
+    width: 5px;
+    height: 0;
+}
+
+[data-gallery-thumbnails]::-webkit-scrollbar-track {
+    background: #DED7CF;
+    border-radius: 999px;
+}
+
+[data-gallery-thumbnails]::-webkit-scrollbar-thumb {
+    background: #A28F7F;
+    border-radius: 999px;
+    transition: background 0.3s ease;
+}
+
+[data-gallery-thumbnails]::-webkit-scrollbar-thumb:hover {
+    background: #584D44;
+}
+
+
+/* =========================================================
+   HELAN | MOBILE THUMBNAIL REFINEMENT
+========================================================= */
+
+@media (max-width: 640px) {
+
+    [data-gallery-thumbnails] {
+        --thumbnail-columns: 3;
+        --thumbnail-height: 50px;
+        --thumbnail-gap: 7px;
+
+        padding-right: 4px;
+    }
+
+    [data-gallery-thumbnails]::-webkit-scrollbar {
+        width: 3px;
+    }
+
+}
